@@ -1,5 +1,3 @@
-Remote operation abstraction wrapper introduction
-
 Remote operation is designed to achieve multiple queries in classic UIA
 concept to provider side by spending only one cross process call. This
 document is written to share basic information and tips for the usage of
